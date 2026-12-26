@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+ <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#26345d"/><stop offset=".5" stop-color="#10182f"/><stop offset="1" stop-color="#151026"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8abaff" stop-opacity=".85"/><stop offset=".45" stop-color="#5767a0" stop-opacity=".25"/><stop offset="1" stop-color="#a881ff" stop-opacity=".7"/></linearGradient>
+ <linearGradient id="trail" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#715bff" stop-opacity="0"/><stop offset=".35" stop-color="#7a62ff" stop-opacity=".65"/><stop offset="1" stop-color="#56e9ff"/></linearGradient>
+ <linearGradient id="arrow" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#c7eaff"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#397bff" stop-opacity=".42"/><stop offset="1" stop-color="#397bff" stop-opacity="0"/></radialGradient>
+ <filter id="glow" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="16"/></filter>
+ <filter id="shadow" x="-40%" y="-30%" width="180%" height="180%"><feGaussianBlur stdDeviation="15"/></filter>
+ <clipPath id="clip"><rect x="42" y="42" width="940" height="940" rx="210"/></clipPath>
+</defs>
+<rect x="42" y="42" width="940" height="940" rx="210" fill="url(#base)"/>
+<g clip-path="url(#clip)">
+ <ellipse cx="630" cy="460" rx="440" ry="430" fill="url(#light)"/>
+ <g fill="none" stroke="url(#trail)" stroke-linecap="round">
+  <path d="M100 611 Q312 474 598 416" stroke-width="58" opacity=".65" filter="url(#glow)"/>
+  <path d="M100 610 Q320 470 603 415" stroke-width="25"/>
+  <path d="M146 694 Q338 552 591 490" stroke-width="15" opacity=".8"/>
+  <path d="M192 515 Q374 402 560 368" stroke-width="12" opacity=".7"/>
+  <path d="M267 745 Q414 634 557 589" stroke-width="9" opacity=".65"/>
+ </g>
+ <path d="M555 302 L842 542 L712 559 L767 683 L699 715 L642 589 L555 678 Z" fill="#040a1c" opacity=".8" transform="translate(0 19)" filter="url(#shadow)"/>
+ <path d="M555 302 L842 542 L712 559 L767 683 L699 715 L642 589 L555 678 Z" fill="url(#arrow)" stroke="#ffffff" stroke-width="9" stroke-linejoin="round"/>
+</g>
+<rect x="44" y="44" width="936" height="936" rx="208" fill="none" stroke="url(#edge)" stroke-width="4"/>
+</svg>
