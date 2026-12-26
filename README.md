@@ -2,7 +2,7 @@
 
 A speed-sensitive cursor motion blur utility for macOS 13 and later, compatible with Apple silicon and Intel Macs.
 
-**[Visit the download website](https://dylankcode15.github.io/macos-cursor-motion-blur/)**
+**[Visit the download website](https://dylankcode15.github.io/cursor-blur/)**
 
 [Download MacOS Cursor Blur 2.7.13 (.pkg)](MacOS-Cursor-Blur.pkg)
 
