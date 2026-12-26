@@ -4,7 +4,7 @@ A speed-sensitive cursor motion blur utility for macOS 13 and later, compatible 
 
 **[Visit the download website](https://dylankcode15.github.io/macos-cursor-motion-blur/)**
 
-[Download MacOS Cursor Blur 2.7.11 (.pkg)](MacOS-Cursor-Blur.pkg)
+[Download MacOS Cursor Blur 2.7.12 (.pkg)](MacOS-Cursor-Blur.pkg)
 
 Open the installer and follow its prompts to install the app in Applications. Launch it from Applications to open settings. The menu bar icon provides access to settings and the motion blur toggle.
 
