@@ -1,15 +1,19 @@
-# MacOS Cursor Blur
+# Cursor Blur
 
-A speed-sensitive cursor motion blur utility for macOS 13 and later, compatible with Apple silicon and Intel Macs.
+A cursor motion blur utility for macOS and Windows.
 
-**[Visit the download website](https://dylankcode15.github.io/cursor-blur/)**
+[Visit the download website](https://dylankcode15.github.io/cursor-blur/)
 
-[Download MacOS Cursor Blur 2.7.13 (.pkg)](MacOS-Cursor-Blur.pkg)
+## Downloads
 
-Open the installer and follow its prompts to install the app in Applications. Launch it from Applications to open settings. The menu bar icon provides access to settings and the motion blur toggle.
+- [macOS 2.7.15 (.pkg)](MacOS-Cursor-Blur.pkg) for macOS 13 or later, Apple silicon and Intel.
+- [Windows 0.1.0 preview x64](Cursor-Blur-Windows-x64.zip) for most Windows 10 and later PCs.
+- [Windows 0.1.0 preview ARM64](Cursor-Blur-Windows-ARM64.zip) for Windows PCs with ARM processors.
 
-The installer contains an ad hoc signed app and has not been notarized by Apple. macOS may display a warning when opening it.
+On Mac, open the installer and follow its prompts, then launch the app from Applications. On Windows, extract the ZIP and open Cursor Blur.exe. Closing the settings window quits the Windows app.
+
+The macOS build is signed locally and has not been notarized by Apple. The Windows preview is unsigned and has not been run on a Windows PC yet. Exclusive fullscreen apps can hide overlays.
 
 ## Website
 
-The site is a static page built with HTML and CSS. GitHub Pages serves it from the root of the main branch.
+GitHub Pages serves the static site from the root of the main branch.
